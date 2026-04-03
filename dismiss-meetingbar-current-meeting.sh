@@ -7,7 +7,7 @@
 
 # Optional parameters:
 # @raycast.packageName MeetingBar
-# @raycast.icon /Users/alex_wolfe/Documents/raycast/calendar.png
+# @raycast.icon images/meetingbar.png
 
 # Documentation:
 # @raycast.description Dismisses the current meeting in MeetingBar.
